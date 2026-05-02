@@ -1,47 +1,47 @@
 Conceptos básicos de while – Semana 3 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Jeferson Franco Fabrega
+Fecha: 1 de mayo de 2026
+Nombre de la rama: jeferson_franco
 
 Responde con tus propias palabras.
 
 1. ¿Qué significa repetir instrucciones en programación?
-
 Respuesta:
+Significa ejecutar el mismo conjunto de instrucciones varias veces de forma automática, sin tener que escribir el código repetido muchas veces.
 
 2. ¿Qué es un ciclo while?
-
 Respuesta:
+Es una estructura de control que permite repetir un bloque de código mientras una condición sea verdadera.
 
 3. ¿Qué significa la condición dentro de un while?
-
 Respuesta:
+Es la regla que se evalúa antes de cada repetición. Si es verdadera el ciclo continúa, y si es falsa el ciclo se detiene.
 
 4. ¿Por qué es importante cambiar una variable dentro del while?
-
 Respuesta:
+Porque si no cambia, la condición nunca dejará de cumplirse y el ciclo puede volverse infinito.
 
 5. ¿Qué es un ciclo infinito?
-
 Respuesta:
+Es un ciclo que nunca termina porque la condición siempre se mantiene verdadera.
 
 6. ¿Qué hace el comando npm run practicar?
-
 Respuesta:
+Ejecuta un script definido en el archivo package.json, en este caso corre el archivo ciclo-while.js.
 
 7. ¿Dónde está definido el comando practicar?
-
 Respuesta:
+Está definido en el archivo package.json dentro de la sección de scripts.
 
 8. ¿Qué diferencia hay entre node archivo.js y npm run practicar?
-
 Respuesta:
+node archivo.js ejecuta directamente un archivo, mientras que npm run practicar ejecuta un script previamente configurado en package.json.
 
 9. ¿Cómo puede servir un while para revisar varias fuentes de información?
-
 Respuesta:
+Permite recorrer varias fuentes una por una hasta terminar, verificando cada una de forma repetitiva.
 
 10. ¿Cómo puede relacionarse un ciclo con el seguimiento de propuestas comunitarias?
-
 Respuesta:
+Se puede usar para repetir un proceso semanal o periódico, registrando avances hasta completar el seguimiento.
